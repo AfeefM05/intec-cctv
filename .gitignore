@@ -7,3 +7,7 @@ database/
 .idea/
 .DS_Store
 Thumbs.db
+images/
+labels.pkl
+face_index.faiss
+face_db.json

@@ -1,8 +1,7 @@
-opencv-python>=4.8.0
-numpy>=1.21.6,<2.0.0
-scipy>=1.10.0
-insightface>=0.7.3
-cython>=3.0.0
-# Use 'onnxruntime-gpu' if you have NVIDIA GPU + CUDA.
-# Use 'onnxruntime' (standard) if you are on CPU only.
-onnxruntime-gpu>=1.16.0
+insightface
+faiss-gpu #change to cpu if not linux
+opencv-python
+pickle-mixin
+onnxruntime
+numpy==1.24.4
+torch #change according to your cuda version
